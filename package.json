@@ -1,0 +1,57 @@
+{
+  "name": "@figoailabs/figochat-capacitor",
+  "version": "2.4.1",
+  "description": "FigoChat for Capacitor and Ionic apps (Angular, React, Vue): a native AI assistant chat with voice notes, file uploads and live agents, built on the FigoChat iOS and Android SDKs.",
+  "main": "dist/cjs/index.js",
+  "module": "dist/esm/index.js",
+  "types": "dist/esm/index.d.ts",
+  "files": [
+    "android/src/main/",
+    "android/build.gradle",
+    "dist/",
+    "ios/Sources",
+    "Package.swift",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "author": "Figo AI Labs <hello@figolabs.ai>",
+  "license": "MIT",
+  "homepage": "https://figolabs.ai",
+  "keywords": [
+    "capacitor",
+    "plugin",
+    "native",
+    "ionic",
+    "angular",
+    "figochat",
+    "chat",
+    "chatbot",
+    "ai",
+    "assistant"
+  ],
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build": "npm run clean && tsc -p tsconfig.json && tsc -p tsconfig.cjs.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "@capacitor/core": ">=8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/core": "8.6.2",
+    "typescript": "~5.9.2"
+  },
+  "capacitor": {
+    "ios": {
+      "src": "ios"
+    },
+    "android": {
+      "src": "android"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
